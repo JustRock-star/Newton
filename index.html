@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="hy">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111a31">
+    <meta name="description" content="Նյուտոնի, տիեզերական ձգողության և խնձորի մասին՝ 7-րդ դասարանի նախագծի համար։">
+    <title>Նյուտոնը, տիեզերական ձգողությունը և… խնձորը</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Անցնել բովանդակությանը</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Գլխավոր էջ">
+        <span class="brand-mark" aria-hidden="true">g</span>
+        <span>Փոքրիկ <strong>մեծ հարցեր</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Գլխավոր նավիգացիա">
+        <a href="#story">Պատմությունը</a>
+        <a href="#gravity">Ձգողությունը</a>
+        <a href="#quiz">Փորձիր քեզ</a>
+      </nav>
+      <a class="header-note" href="#about">Ֆիզիկա · 7-րդ դասարան</a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-stars" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Գիտության մի մեծ գաղափարի պատմություն</p>
+          <h1>Նյուտոնը,<br>տիեզերական ձգողությունը<br>և… <span>խնձորը</span></h1>
+          <p class="hero-intro">Ինչպե՞ս մի սովորական խնձորը դարձավ հուշում՝ հասկանալու Երկրի ու ամբողջ տիեզերքի գաղտնիքներից մեկը։</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#story">Բացահայտենք պատմությունը <span aria-hidden="true">↘</span></a>
+            <button class="button button-quiet" id="drop-apple" type="button"><span class="play-icon" aria-hidden="true">↓</span> Գցել խնձորը</button>
+          </div>
+          <div class="hero-caption"><span class="caption-line"></span> Փոքր հարցեր, մեծ բացահայտումներ</div>
+        </div>
+        <div class="space-art" aria-label="Երկրի շուրջ պտտվող խնձորի նկարազարդում" role="img">
+          <div class="art-label art-label-top"><span></span> Տիեզերք</div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="planet planet-earth"><span class="earth-land"></span></div>
+          <div class="planet planet-moon"></div>
+          <div class="orbit-apple" id="orbit-apple">
+            <svg viewBox="0 0 64 72" aria-hidden="true">
+              <path d="M33 18c-2-7 1-12 8-15" fill="none" stroke="#573d22" stroke-linecap="round" stroke-width="4"/>
+              <path d="M36 8c5-6 13-7 19-4-3 7-10 10-18 8" fill="#86b878"/>
+              <path d="M31 22c-8-7-21-3-24 8-4 14 5 35 17 38 4 1 7-2 11-2s7 3 11 2c12-3 21-24 17-38-3-11-16-15-24-8-2 2-6 2-8 0Z" fill="#ef6959"/>
+              <path d="M13 34c-1 8 2 17 7 22" fill="none" stroke="#ff9b7d" stroke-linecap="round" stroke-width="4"/>
+            </svg>
+          </div>
+          <div class="art-label art-label-bottom"><span></span> Ձգողություն՝ ամենուր</div>
+          <div class="art-note"><span class="note-icon">✳</span><span>Երկիրը ձգում է խնձորին,<br>իսկ խնձորն էլ՝ Երկրին։</span></div>
+        </div>
+        <div class="hero-bottom">
+          <span>Սահեցրու՝ շարունակելու համար</span>
+          <span class="scroll-mark" aria-hidden="true">↓</span>
+          <span class="hero-bottom-right">01 — 04</span>
+        </div>
+      </section>
+
+      <section class="story-section section-wrap" id="story">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-dot"></span> Ամեն ինչ սկսվեց մի հարցից</p>
+          <h2>Մի խնձոր։<br><span>Մեծ հարց։</span></h2>
+        </div>
+        <div class="story-layout">
+          <div class="story-text">
+            <p class="lead">Պատկերացրու՝ նստած ես ծառի տակ, և խնձորն ընկնում է գետնին։ Իսկ եթե հարցնես՝ <em>ինչո՞ւ</em>։</p>
+            <p>Սըր Իսահակ Նյուտոնը (1643–1727) անգլիացի գիտնական էր։ 1665–1666 թվականներին, երբ ժանտախտի պատճառով Քեմբրիջի համալսարանը փակվել էր, նա որոշ ժամանակ անցկացրեց իր հայրենի Վուլսթորպ գյուղում։ Պատմության համաձայն՝ հենց այդ օրերին խնձորի ընկնելը նրան մտածելու առիթ տվեց։</p>
+            <p>Նյուտոնը հարցրեց՝ միգուցե նույն ուժը, որը խնձորին ներքև է քաշում, ազդո՞ւմ է նաև Լուսնի վրա և պահո՞ւմ նրան Երկրի շուրջ պտտվելիս։</p>
+            <div class="quote-card">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <p>Գուցե խնձորը պարզապես չընկավ։ Գուցե այն օգնեց Նյուտոնին նայել դեպի երկինք։</p>
+              <span class="quote-credit">Մտածելու տեղ թողնող պատմություն</span>
+            </div>
+          </div>
+          <aside class="story-aside">
+            <div class="apple-tree-art" aria-hidden="true">
+              <div class="sun-glow"></div>
+              <div class="tree-crown crown-one"></div><div class="tree-crown crown-two"></div><div class="tree-crown crown-three"></div>
+              <div class="tree-trunk"></div><div class="tree-ground"></div>
+              <div class="falling-fruit fruit-one"></div><div class="falling-fruit fruit-two"></div>
+              <span class="tree-spark spark-one">✦</span><span class="tree-spark spark-two">✳</span>
+              <span class="tree-year">1665—1666</span>
+            </div>
+            <div class="aside-caption"><span class="aside-number">01</span><span><strong>Վուլսթորպ, Անգլիա</strong><br>Գաղափարի ծննդավայրի պատմությունը</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="gravity-section" id="gravity">
+        <div class="section-wrap gravity-inner">
+          <div class="section-heading">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Մի ուժ՝ բոլորի համար</p>
+            <h2>Ի՞նչ է <span>ձգողությունը</span></h2>
+            <p class="heading-subtitle">Ձգողությունը այն ուժն է, որով մարմինները ձգում են միմյանց։ Այն գործում է թե՛ Երկրի վրա, թե՛ տիեզերքում։</p>
+          </div>
+          <div class="gravity-grid">
+            <article class="gravity-card">
+              <span class="card-index">01 / ՄԵՐ ՄՈՏ</span>
+              <div class="mini-visual visual-fall" aria-hidden="true"><span class="visual-apple">●</span><span class="visual-arrow">↓</span><span class="visual-ground"></span></div>
+              <h3>Ինչո՞ւ է խնձորն ընկնում</h3>
+              <p>Երկիրը ձգում է խնձորին իր կենտրոնի կողմը։ Այդ պատճառով բաց թողած առարկան ընկնում է գետնին։</p>
+            </article>
+            <article class="gravity-card">
+              <span class="card-index">02 / ՏԻԵԶԵՐՔՈՒՄ</span>
+              <div class="mini-visual visual-orbit" aria-hidden="true"><span class="mini-earth"></span><span class="mini-moon"></span><span class="mini-orbit"></span></div>
+              <h3>Ինչպե՞ս է Լուսինը մնում ուղեծրում</h3>
+              <p>Երկրի ձգողությունն ազդում է նաև Լուսնի վրա։ Լուսինը շարժվում է առաջ, իսկ ձգողությունը պահում է նրա ուղեծիրը։</p>
+            </article>
+            <article class="gravity-card">
+              <span class="card-index">03 / ԱՄԵՆՈՒՐ</span>
+              <div class="mini-visual visual-pull" aria-hidden="true"><span class="pull-dot dot-a"></span><span class="pull-dot dot-b"></span><span class="pull-line"></span><span class="pull-arrow left">←</span><span class="pull-arrow right">→</span></div>
+              <h3>Բոլոր մարմինները ձգում են</h3>
+              <p>Դու նույնպես ձգում ես Երկրին, իսկ Երկիրը՝ քեզ։ Պարզապես Երկիրն այնքան մեծ է, որ նրա ձգողությունն ավելի նկատելի է։</p>
+            </article>
+          </div>
+          <div class="gravity-fact">
+            <span class="fact-icon" aria-hidden="true">✦</span>
+            <p><strong>Գիտե՞ս։</strong> Երկրի մակերևույթին ազատ անկման արագացումը մոտավորապես <strong>9.8 մ/վ²</strong> է։ Սա նշանակում է, որ ընկնող մարմնի արագությունն ամեն վայրկյան մեծանում է մոտ 9.8 մ/վ-ով՝ եթե օդի դիմադրությունը հաշվի չառնենք։</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="truth-section section-wrap">
+        <div class="truth-label"><span class="truth-spark">✳</span><span>Պատմությո՞ւն, թե՞ փաստ</span></div>
+        <div class="truth-copy">
+          <h2>Խնձորը նրա գլխի՞ն ընկավ։</h2>
+          <p>Այս հայտնի պատմության մեջ խնձորի ընկնելը հիշատակվում է Նյուտոնի ժամանակակիցների պատմածներում։ Սակայն չկա վստահելի ապացույց, որ այն ընկել է հենց նրա գլխին։ Խնձորի պատմությունը կարող է ցույց տալ, թե ինչ հարցի շուրջ էր նա մտածում, բայց ձգողության տեսությունը ձևավորվեց երկար տարիների ուսումնասիրությունների արդյունքում։</p>
+        </div>
+        <div class="truth-stamp"><span>ՓԱՍՏ</span><strong>Հարցնելը<br>գիտության սկիզբն է</strong></div>
+      </section>
+
+      <section class="timeline-section">
+        <div class="section-wrap">
+          <div class="timeline-head">
+            <div>
+              <p class="eyebrow eyebrow-dark"><span class="eyebrow-dot"></span> Գիտնականի ճանապարհը</p>
+              <h2>Մի հայացք՝ <span>ժամանակի մեջ</span></h2>
+            </div>
+            <p>Երբեմն մեծ բացահայտման համար պետք են տարիներ, համբերություն ու ճիշտ հարցեր։</p>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item"><span class="timeline-dot"></span><span class="timeline-year">1643</span><h3>Ծնվում է Նյուտոնը</h3><p>Անգլիայի Վուլսթորպ գյուղում։</p></article>
+            <article class="timeline-item"><span class="timeline-dot"></span><span class="timeline-year">1665–1666</span><h3>Խնձորի պատմությունը</h3><p>Նյուտոնը մտածում է Երկրի ձգողության մասին։</p></article>
+            <article class="timeline-item"><span class="timeline-dot"></span><span class="timeline-year">1687</span><h3>Հրատարակվում է գիրքը</h3><p>Ներկայացնում է տիեզերական ձգողության օրենքը։</p></article>
+            <article class="timeline-item"><span class="timeline-dot"></span><span class="timeline-year">1727</span><h3>Ժառանգությունը մնում է</h3><p>Նրա գաղափարները փոխում են գիտության ընթացքը։</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="quiz-section section-wrap" id="quiz">
+        <div class="quiz-card">
+          <div class="quiz-heading">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Փոքրիկ ստուգում</p>
+            <h2>Ի՞նչ ես <span>մտապահել</span></h2>
+            <p>Ընտրիր ճիշտ պատասխանը։</p>
+          </div>
+          <form id="gravity-quiz">
+            <fieldset>
+              <legend>Ի՞նչն է պահում Լուսնին Երկրի շուրջը պտտվելիս։</legend>
+              <label class="quiz-option"><input type="radio" name="answer" value="a"><span class="option-letter">Ա</span><span>Միայն Լուսնի լույսը</span></label>
+              <label class="quiz-option"><input type="radio" name="answer" value="b"><span class="option-letter">Բ</span><span>Երկրի ձգողությունը</span></label>
+              <label class="quiz-option"><input type="radio" name="answer" value="c"><span class="option-letter">Գ</span><span>Տիեզերքում քամին</span></label>
+              <button class="button button-light quiz-submit" type="submit">Ստուգել պատասխանը <span aria-hidden="true">→</span></button>
+              <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+          </form>
+          <div class="quiz-orbit" aria-hidden="true"><span></span><i></i><b></b></div>
+        </div>
+      </section>
+
+      <section class="closing-section" id="about">
+        <div class="closing-orb" aria-hidden="true">?</div>
+        <p class="eyebrow eyebrow-dark"><span class="eyebrow-dot"></span> Մտածիր, դիտիր, հարցրու</p>
+        <h2>Հաջորդ մեծ հարցը<br><span>գուցե քո՞նն է։</span></h2>
+        <p>Գիտությունը սկսվում է այն պահին, երբ մենք համարձակվում ենք հարցնել՝ «իսկ ինչո՞ւ»։</p>
+        <a class="back-top" href="#top">Վերադառնալ վերև <span aria-hidden="true">↑</span></a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>Ֆիզիկայի նախագիծ · 7-րդ դասարան</span>
+      <span>Պատրաստված է հետաքրքրասիրությամբ <span class="footer-star">✳</span></span>
+    </footer>
+  </body>
+</html>
